@@ -1,0 +1,5 @@
+risk_tier,customers,share_pct,observed_churn_rate_synthetic,monthly_revenue_inr,revenue_at_risk_6m_inr,scenario_net_value_6m_inr
+critical,70,2.9,0.8857,40730.0,201964.89,18853.71
+high,88,3.7,0.6477,54112.0,192643.41,12557.23
+watch,220,9.2,0.4091,143580.0,333297.76,14497.95
+healthy,2022,84.2,0.0702,1512878.0,691277.04,0.0

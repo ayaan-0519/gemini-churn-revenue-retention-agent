@@ -1,0 +1,190 @@
+{
+  "dataset": {
+    "customers": 2400,
+    "seed": 17,
+    "synthetic": true,
+    "observed_churn_rate": 0.1462
+  },
+  "metrics": {
+    "train": {
+      "n": 1920,
+      "churn_rate": 0.1432,
+      "roc_auc": 0.8573,
+      "precision_at_0_5": 0.7627,
+      "recall_at_0_5": 0.3273,
+      "confusion_at_0_5": {
+        "tp": 90,
+        "fp": 28,
+        "fn": 185,
+        "tn": 1617
+      }
+    },
+    "test": {
+      "n": 480,
+      "churn_rate": 0.1583,
+      "roc_auc": 0.8761,
+      "precision_at_0_5": 0.725,
+      "recall_at_0_5": 0.3816,
+      "confusion_at_0_5": {
+        "tp": 29,
+        "fp": 11,
+        "fn": 47,
+        "tn": 393
+      }
+    }
+  },
+  "coefficients_ranked": [
+    {
+      "feature": "recency_days",
+      "standardised_coefficient": 0.435
+    },
+    {
+      "feature": "app_sessions_30d",
+      "standardised_coefficient": -0.4134
+    },
+    {
+      "feature": "support_tickets_90d",
+      "standardised_coefficient": 0.4093
+    },
+    {
+      "feature": "avg_csat",
+      "standardised_coefficient": -0.3986
+    },
+    {
+      "feature": "orders_90d",
+      "standardised_coefficient": -0.3527
+    },
+    {
+      "feature": "tenure_months",
+      "standardised_coefficient": -0.2204
+    },
+    {
+      "feature": "discount_pct_used",
+      "standardised_coefficient": 0.1717
+    },
+    {
+      "feature": "payment_failures_90d",
+      "standardised_coefficient": 0.1201
+    },
+    {
+      "feature": "escalated_tickets",
+      "standardised_coefficient": 0.1122
+    },
+    {
+      "feature": "return_rate",
+      "standardised_coefficient": 0.1062
+    },
+    {
+      "feature": "is_premium",
+      "standardised_coefficient": 0.0447
+    },
+    {
+      "feature": "email_opt_in",
+      "standardised_coefficient": -0.0408
+    },
+    {
+      "feature": "monthly_fee_inr",
+      "standardised_coefficient": -0.0205
+    }
+  ],
+  "risk_tiers": {
+    "critical": {
+      "customers": 70,
+      "share_pct": 2.9,
+      "observed_churn_rate_synthetic": 0.8857,
+      "monthly_revenue_inr": 40730.0,
+      "revenue_at_risk_6m_inr": 201964.89,
+      "scenario_net_value_6m_inr": 18853.71
+    },
+    "high": {
+      "customers": 88,
+      "share_pct": 3.7,
+      "observed_churn_rate_synthetic": 0.6477,
+      "monthly_revenue_inr": 54112.0,
+      "revenue_at_risk_6m_inr": 192643.41,
+      "scenario_net_value_6m_inr": 12557.23
+    },
+    "watch": {
+      "customers": 220,
+      "share_pct": 9.2,
+      "observed_churn_rate_synthetic": 0.4091,
+      "monthly_revenue_inr": 143580.0,
+      "revenue_at_risk_6m_inr": 333297.76,
+      "scenario_net_value_6m_inr": 14497.95
+    },
+    "healthy": {
+      "customers": 2022,
+      "share_pct": 84.2,
+      "observed_churn_rate_synthetic": 0.0702,
+      "monthly_revenue_inr": 1512878.0,
+      "revenue_at_risk_6m_inr": 691277.04,
+      "scenario_net_value_6m_inr": 0.0
+    }
+  },
+  "action_queue_counts": {
+    "Service recovery: human callback and unresolved-issue check before any offer": 171,
+    "Win-back: personalised picks + pause-plan option instead of cancel": 120,
+    "Fit/quality check with easy exchange, then a curated replacement": 33,
+    "Re-onboarding: 2-minute value tour + first-order-of-month reminder": 25,
+    "Light-touch engagement nudge; no discount yet": 22,
+    "Payment-recovery help: retry link + UPI/card update reminder": 6,
+    "Targeted retention offer capped by revenue at risk": 1
+  },
+  "by_city": {
+    "Ahmedabad": {
+      "customers": 154,
+      "avg_churn_probability": 0.18,
+      "revenue_at_risk_6m_inr": 106209.05
+    },
+    "Bengaluru": {
+      "customers": 390,
+      "avg_churn_probability": 0.1294,
+      "revenue_at_risk_6m_inr": 198148.78
+    },
+    "Chennai": {
+      "customers": 189,
+      "avg_churn_probability": 0.1342,
+      "revenue_at_risk_6m_inr": 105458.45
+    },
+    "Delhi NCR": {
+      "customers": 411,
+      "avg_churn_probability": 0.1447,
+      "revenue_at_risk_6m_inr": 242904.04
+    },
+    "Hyderabad": {
+      "customers": 261,
+      "avg_churn_probability": 0.16,
+      "revenue_at_risk_6m_inr": 167718.37
+    },
+    "Kolkata": {
+      "customers": 160,
+      "avg_churn_probability": 0.1473,
+      "revenue_at_risk_6m_inr": 93313.94
+    },
+    "Mumbai": {
+      "customers": 570,
+      "avg_churn_probability": 0.1531,
+      "revenue_at_risk_6m_inr": 355590.22
+    },
+    "Pune": {
+      "customers": 265,
+      "avg_churn_probability": 0.1451,
+      "revenue_at_risk_6m_inr": 149840.25
+    }
+  },
+  "assumptions": {
+    "save_rate_by_tier": {
+      "critical": 0.18,
+      "high": 0.12,
+      "watch": 0.06,
+      "healthy": 0.0
+    },
+    "intervention_cost_inr_by_tier": {
+      "critical": 250,
+      "high": 120,
+      "watch": 25,
+      "healthy": 0
+    },
+    "note": "Scenario assumptions for prioritisation, not measured uplift."
+  }
+}
